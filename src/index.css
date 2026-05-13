@@ -1,0 +1,43 @@
+/* --- MANAGED FONT IMPORTS START (do not edit manually) --- */
+/* INTERNAL USE NAME: Heading */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* INTERNAL USE NAME: Body */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* --- MANAGED FONT IMPORTS END --- */
+
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+:root {
+  --background: #F7F6FA;
+  --background-muted: #EEEAF4;
+  --background-elevated: #E8E4F0;
+  --text-primary: #28223A;
+  --text-secondary: #8C7EA0;
+  --text-subtle: #A89BB3;
+  --accent: #8A72C4;
+  --accent-hover: #7A62B4;
+  --accent-elevated: #9A82D4;
+  --accent-coach: #5A8AC4;
+  --accent-coach-hover: #4A7AB4;
+  --accent-coach-elevated: #6A9AD4;
+  --status-met: #72B08A;
+  --status-met-hover: #62A07A;
+  --status-met-elevated: #82C09A;
+  --status-partial: #E8D490;
+  --status-partial-hover: #D8C480;
+  --status-partial-elevated: #F8E4A0;
+  --status-missed: #E89AAA;
+  --status-missed-hover: #D88A9A;
+  --status-missed-elevated: #F8AABA;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
